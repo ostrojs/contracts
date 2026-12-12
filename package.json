@@ -1,6 +1,6 @@
 {
     "name": "@ostro/contracts",
-    "version": "2.0.0-alpha.6",
+    "version": "2.0.0",
     "description": "Contracts module for OstroJS",
     "exports": {
         "./*": {
@@ -39,7 +39,7 @@
     },
     "homepage": "https://github.com/ostrojs/contracts#readme",
     "devDependencies": {
-        "@ostro/builder": "^2.0.0-alpha.5",
+        "@ostro/builder": "^2.0.0",
         "@types/jest": "^30.0.0",
         "@types/node": "^22.0.0",
         "jest": "^30.5.2",
