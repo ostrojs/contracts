@@ -1,6 +1,6 @@
 {
   "name": "@ostro/contracts",
-  "version": "2.1.0-next.0",
+  "version": "2.1.0",
   "description": "Contracts module for OstroJS",
   "exports": {
     "./*": {
